@@ -1,0 +1,6 @@
+{
+  "name": "Pine Woods Vietnam - Mua Sắm Gia Dụng Thông Minh",
+  "description": "Ứng dụng mua sắm gia dụng, thiết bị nhà bếp và phụ kiện phòng tắm cao cấp phong cách Pinewoods Vietnam, hỗ trợ đặt hàng trực tuyến, thanh toán VietQR / COD và quản lý đơn hàng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
